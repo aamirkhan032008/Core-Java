@@ -7,6 +7,6 @@ public static void main(String[] args) {
 	hm.put(1, "b");
 	hm.put(3, "c");
 	LinkedHashMap<Integer, String>m=new LinkedHashMap<Integer, String>(hm);
-	System.out.println(hm);
+	System.out.println(m);
 }
 }

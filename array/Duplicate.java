@@ -1,4 +1,4 @@
-package com.array;
+ package com.array;
 
 public class Duplicate {
 public static void main(String[] args) {

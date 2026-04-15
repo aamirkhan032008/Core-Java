@@ -5,7 +5,7 @@ public class AlClone {
 	    public static void main(String[] args) {
 	        ArrayList<String> list1 = new ArrayList<>();
 	        list1.add("Aamir");
-	        list1.add("Moiez");
+	        list1.add("Khan");
 
 	        @SuppressWarnings("unchecked")
 			ArrayList<String> list2 = (ArrayList<String>) list1.clone();

@@ -4,6 +4,7 @@ import java.util.*;
 
 public class PriorityQueueDemo {
 public static void main(String[] args) {
+	//PriorityQueue<Integer> p=new PriorityQueue<>(Collections.reverseOrder());
 	PriorityQueue<Integer> p=new PriorityQueue<>();
 	//System.out.println(p.peek()); // null
 	//System.out.println(p.element()); // NoSuchElementException
