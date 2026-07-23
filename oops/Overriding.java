@@ -2,13 +2,13 @@ package com.oops;
 
  class Manage{
 	void empid() {
-		System.out.println("the empid is: 28");
+		System.out.println("first empid is: 28");
 	}
 }
 class Manager extends Manage{
 	@Override
 	void empid() {
-		System.out.println("second emp id is: 101");
+		System.out.println("second empid is: 101");
 	}
 }
 public class Overriding {

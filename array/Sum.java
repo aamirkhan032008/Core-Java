@@ -8,5 +8,13 @@ public class Sum {
 			sum+=a[i];
 		}
 		System.out.println(sum);
+//		int[] a = {10,20,30};
+//
+//		int[] b = a;
+//
+//		b[0] = 100;
+//
+//		System.out.println(a[0]);
+//		System.out.println(b[0]);
 	}
 }
